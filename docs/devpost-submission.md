@@ -16,7 +16,7 @@ React, TypeScript, Vite, Vitest, CSS, Multinomial Logistic Regression, Client-si
 
 - Live demo: https://vedantps-fr.github.io/clause-and-effect/
 - Source code: https://github.com/vedantps-fr/clause-and-effect
-- Demo video (55s, narrated): https://vedantps-fr.github.io/clause-and-effect/demo.mp4
+- Demo video: https://youtu.be/EFkZDbeE7Vo
 - Sample lease: built into the app (click **Sample lease**)
 
 ## Detailed description
