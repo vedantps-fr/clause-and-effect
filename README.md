@@ -6,6 +6,8 @@ Built for **SLAY HACKS 2026** by **Vedant** (solo).
 
 **Live demo:** https://vedantps-fr.github.io/clause-and-effect/
 
+**Demo video (55s):** https://vedantps-fr.github.io/clause-and-effect/demo.mp4
+
 ## Screenshots
 
 | Landing | Lease review |
