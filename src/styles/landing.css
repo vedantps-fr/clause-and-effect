@@ -1,0 +1,300 @@
+/* =========================================================
+   Landing — hero, drop card, three benefits
+   ========================================================= */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+  gap: 56px;
+  align-items: center;
+  padding: 40px 0 54px;
+}
+
+.hero__copy {
+  min-width: 0;
+}
+
+.hero h1 {
+  max-width: 650px;
+  margin: 0 0 26px;
+  font-size: clamp(2.4rem, 5vw, 4.55rem);
+  font-weight: 800;
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+}
+
+.hero__lede {
+  max-width: 555px;
+  margin: 0 0 28px;
+  font-size: clamp(1rem, 1.25vw, 1.08rem);
+  font-weight: 500;
+  line-height: 1.7;
+  color: var(--ink-soft);
+}
+
+.trust-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.78rem;
+  font-weight: 650;
+  color: var(--ink-soft);
+}
+
+.trust-row li {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.trust-row svg {
+  color: var(--sage-deep);
+}
+
+/* ---------- Drop card ---------- */
+.drop-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 26px 26px 20px;
+  border-radius: 30px;
+  background: rgba(255, 253, 248, 0.94);
+  box-shadow:
+    0 30px 60px -40px rgba(23, 35, 59, 0.48),
+    inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+.drop-card.is-dragging {
+  border-color: var(--coral);
+  box-shadow:
+    0 0 0 4px rgba(217, 83, 52, 0.14),
+    0 30px 60px -40px rgba(23, 35, 59, 0.48);
+  transform: translateY(-2px);
+}
+
+.drop-card__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 15px;
+}
+
+.drop-card__head h2 {
+  margin: 0;
+  font-size: clamp(1.22rem, 2vw, 1.5rem);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+.ai-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  padding: 6px 10px;
+  border: 1px solid #c9dccf;
+  border-radius: 999px;
+  background: #e9f1eb;
+  color: #2c5b4b;
+  font-family: var(--font-display);
+  font-size: 0.47rem;
+  font-weight: 700;
+  letter-spacing: 0.065em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.file-chip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  padding: 8px 9px 8px 11px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: rgba(244, 240, 231, 0.72);
+  color: var(--ink-soft);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.file-chip__name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.file-chip__remove {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(23, 35, 59, 0.07);
+  color: var(--ink-soft);
+  transition: background 0.18s ease;
+}
+
+.file-chip__remove:hover {
+  background: rgba(23, 35, 59, 0.14);
+  color: var(--ink);
+}
+
+.lease-input {
+  width: 100%;
+  min-height: 252px;
+  padding: 16px 17px;
+  resize: vertical;
+  border: 1px solid var(--line-strong);
+  border-radius: 16px;
+  background: #fffefb;
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 0.89rem;
+  font-weight: 500;
+  line-height: 1.66;
+  transition:
+    border-color 0.18s ease,
+    box-shadow 0.18s ease,
+    background 0.18s ease;
+}
+
+.lease-input::placeholder {
+  color: #9a978c;
+  font-weight: 500;
+}
+
+.lease-input:hover {
+  border-color: #aca18d;
+}
+
+.lease-input:focus {
+  outline: none;
+  border-color: var(--ink);
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(23, 35, 59, 0.09);
+}
+
+.drop-card__actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+  margin-top: 14px;
+}
+
+.drop-card__tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px 16px;
+}
+
+.form-error {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 14px 0 0;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #fae5dd;
+  color: #922f1a;
+  font-size: 0.78rem;
+  font-weight: 650;
+  line-height: 1.5;
+}
+
+.form-error svg {
+  margin-top: 2px;
+}
+
+.drop-card__note {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  margin: 14px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  color: var(--ink-faint);
+  font-size: 0.71rem;
+  font-weight: 550;
+  line-height: 1.5;
+}
+
+.drop-card__note svg {
+  margin-top: 1px;
+  color: var(--sage-deep);
+}
+
+/* ---------- Benefits strip ---------- */
+.benefits {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.benefit {
+  padding: 22px 22px 24px;
+  border-top: 1px solid var(--line-strong);
+}
+
+.benefit__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 26px;
+}
+
+.benefit__number {
+  font-family: var(--font-display);
+  font-size: 0.62rem;
+  font-weight: 650;
+  letter-spacing: 0.08em;
+  color: var(--ink-faint);
+  font-variant-numeric: tabular-nums;
+}
+
+.benefit__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: rgba(23, 35, 59, 0.07);
+  color: var(--ink);
+}
+
+.benefit h3 {
+  margin: 0 0 10px;
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  font-weight: 750;
+  line-height: 1.48;
+  letter-spacing: 0.005em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.benefit p {
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 500;
+  line-height: 1.68;
+  color: var(--ink-soft);
+}

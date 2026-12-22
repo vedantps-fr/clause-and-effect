@@ -1,0 +1,258 @@
+/* =========================================================
+   Responsive rules
+   ========================================================= */
+@media (max-width: 1080px) {
+  .hero {
+    gap: 36px;
+  }
+
+  .review-head {
+    gap: 28px;
+  }
+}
+
+@media (max-width: 980px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 26px 0 42px;
+  }
+
+  .hero__copy {
+    max-width: 760px;
+  }
+
+  .drop-card {
+    width: 100%;
+    max-width: 680px;
+  }
+
+  .review-head {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    align-items: start;
+  }
+
+  .verdict {
+    width: 100%;
+    max-width: 540px;
+  }
+
+  .review-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .side-pane {
+    position: static;
+  }
+
+  .email-draft {
+    max-height: 280px;
+  }
+}
+
+@media (max-width: 860px) {
+  .benefits {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .benefit {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    padding: 20px 0 22px;
+  }
+
+  .benefit__top {
+    margin-bottom: 14px;
+  }
+}
+
+@media (max-width: 760px) {
+  .shell {
+    width: calc(100% - 32px);
+    padding-top: 14px;
+    padding-bottom: 58px;
+  }
+
+  .topbar__inner,
+  .site-footer__inner {
+    width: calc(100% - 32px);
+  }
+
+  .topbar__inner {
+    min-height: 68px;
+  }
+
+  .hero h1 {
+    margin-bottom: 20px;
+    font-size: clamp(2rem, 10vw, 3rem);
+    line-height: 1.06;
+    letter-spacing: -0.03em;
+  }
+
+  .hero__lede {
+    margin-bottom: 22px;
+    font-size: 0.96rem;
+  }
+
+  .drop-card {
+    padding: 20px 17px 16px;
+    border-radius: 24px;
+  }
+
+  .lease-input {
+    min-height: 220px;
+    font-size: 16px;
+  }
+
+  .drop-card__actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .drop-card__tools {
+    justify-content: flex-start;
+    padding: 0 2px;
+  }
+
+  .drop-card__actions .button {
+    width: 100%;
+  }
+
+  .benefit h3 {
+    font-size: 0.68rem;
+  }
+
+  .review-head h1 {
+    font-size: clamp(1.62rem, 7.2vw, 2.25rem);
+    line-height: 1.16;
+  }
+
+  .verdict {
+    max-width: none;
+    padding: 19px 18px 17px;
+    border-radius: 20px;
+  }
+
+  .verdict__score strong {
+    font-size: 2.6rem;
+  }
+
+  .clause-toolbar__hint {
+    width: 100%;
+  }
+
+  .clause-card__toggle {
+    gap: 10px;
+    padding: 15px 13px 14px 12px;
+  }
+
+  .clause-card__text {
+    font-size: 0.89rem;
+  }
+
+  .clause-card__detail {
+    margin: 0 12px 13px 12px;
+    padding: 14px 13px 12px;
+  }
+
+  .email-card {
+    padding: 19px 17px 17px;
+  }
+
+  .email-draft {
+    max-height: none;
+  }
+
+  .site-footer__inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 9px;
+  }
+}
+
+@media (max-width: 560px) {
+  .local-pill {
+    padding: 9px;
+  }
+
+  .local-pill span {
+    display: none;
+  }
+
+  .brand__text small {
+    display: none;
+  }
+
+  .brand__text strong {
+    font-size: 0.86rem;
+  }
+
+  .brand {
+    gap: 10px;
+  }
+
+  .trust-row {
+    gap: 8px 14px;
+    font-size: 0.75rem;
+  }
+
+  .ai-badge {
+    padding: 5px 8px;
+    font-size: 0.43rem;
+  }
+
+  .segmented {
+    width: 100%;
+  }
+
+  .segmented__item {
+    flex: 1;
+    justify-content: center;
+    padding: 8px 9px;
+    font-size: 0.72rem;
+  }
+
+  .clause-card__number {
+    width: 19px;
+    font-size: 0.55rem;
+  }
+
+  .clause-card__chevron {
+    width: 26px;
+    height: 26px;
+  }
+
+  .risk-badge {
+    font-size: 0.43rem;
+    padding: 4px 7px;
+  }
+
+  .category-tag,
+  .issue-tag {
+    font-size: 0.62rem;
+  }
+
+  .clause-card__detail {
+    margin: 0 10px 11px 10px;
+    padding: 13px 12px 11px;
+  }
+
+  .detail-block p {
+    font-size: 0.81rem;
+  }
+
+  .verdict__counts dt {
+    font-size: 0.4rem;
+  }
+
+  .verdict__counts dd {
+    font-size: 1.08rem;
+  }
+
+  .back-link {
+    margin-bottom: 18px;
+  }
+}
